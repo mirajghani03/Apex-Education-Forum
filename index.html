@@ -1,0 +1,3199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>APEX EDUCATION FORUM | Since 2017</title>
+  <meta name="description"
+    content="APEX EDUCATION FORUM (Since 2017) - Empowering minds and shaping futures in Malir, Karachi with practical tech, Web Development, AI App Building, Computer Literacy, and English Language mastery.">
+  <style>
+    /* ============================================================
+       APEX EDUCATION FORUM - GLOBAL VARIABLES & RESET
+       ============================================================ */
+    :root {
+      /* Theme Color Palette */
+      --color-top-bar: #F7B9C4;
+      --color-top-bar-text: #1E2B3A;
+      --color-primary-red: #E61E2A;
+      --color-primary-red-hover: #C5131E;
+      --color-royal-blue: #1565C0;
+      --color-royal-blue-hover: #0D47A1;
+      --color-sky-blue: #1E88E5;
+      --color-sky-blue-hover: #1976D2;
+      --color-navy-dark: #1E2D3D;
+      --color-navy-slate: #263545;
+      --color-footer-navy: #18222D;
+      --color-white: #FFFFFF;
+      --color-tint-bg: #F4F6FA;
+      --color-soft-pink: #F8BBD0;
+      --color-text-main: #2C3E50;
+      --color-text-muted: #64748B;
+      --color-text-light: #E2E8F0;
+      --color-border: #E2E8F0;
+      --color-border-dark: #334454;
+
+      /* Typography */
+      --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --transition-smooth: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+      --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.06);
+      --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+      --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.12);
+      --shadow-glow: 0 0 20px rgba(230, 30, 42, 0.35);
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 16px;
+      --radius-full: 9999px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--font-family);
+      color: var(--color-text-main);
+      background-color: var(--color-white);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: var(--transition-smooth);
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    button,
+    input,
+    textarea,
+    select {
+      font-family: inherit;
+      font-size: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Section Utilities */
+    .section-title-wrap {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .section-badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--color-royal-blue);
+      background: rgba(21, 101, 192, 0.08);
+      padding: 0.35rem 1rem;
+      border-radius: var(--radius-full);
+      margin-bottom: 0.75rem;
+    }
+
+    .section-badge.badge-white {
+      color: var(--color-white);
+      background: rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+
+    .section-title {
+      font-size: 2.25rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      color: var(--color-navy-dark);
+      margin-bottom: 0.75rem;
+      position: relative;
+    }
+
+    .section-title.title-white {
+      color: var(--color-white);
+    }
+
+    .title-bar {
+      width: 60px;
+      height: 4px;
+      background: linear-gradient(90deg, var(--color-primary-red), var(--color-sky-blue));
+      margin: 0.75rem auto 1rem;
+      border-radius: var(--radius-full);
+    }
+
+    .section-subtitle {
+      font-size: 1.05rem;
+      color: var(--color-text-muted);
+      max-width: 650px;
+      margin: 0 auto;
+    }
+
+    .section-subtitle.subtitle-light {
+      color: #94A3B8;
+    }
+
+    /* ============================================================
+       1. TOP HEADER BAR
+       ============================================================ */
+    .top-header-bar {
+      background-color: var(--color-top-bar);
+      color: var(--color-top-bar-text);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 0.5rem 0;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    }
+
+    .top-header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .top-info-left {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+    }
+
+    .top-info-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .top-info-item svg {
+      width: 14px;
+      height: 14px;
+      fill: var(--color-primary-red);
+    }
+
+    .top-info-right {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .top-badge-pill {
+      background: var(--color-primary-red);
+      color: var(--color-white);
+      padding: 0.2rem 0.65rem;
+      border-radius: var(--radius-full);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .top-badge-pill:hover {
+      background: var(--color-primary-red-hover);
+    }
+
+    /* ============================================================
+       MAIN HEADER & NAVIGATION
+       ============================================================ */
+    .main-header {
+      background-color: var(--color-white);
+      box-shadow: var(--shadow-sm);
+      position: sticky;
+      top: 0;
+      z-index: 990;
+      transition: var(--transition-smooth);
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.75rem 0;
+      position: relative;
+    }
+
+    /* Brand Logo & Name */
+    .brand-link {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      text-decoration: none;
+    }
+
+    .brand-logo-svg {
+      width: 52px;
+      height: 52px;
+      flex-shrink: 0;
+      filter: drop-shadow(0 2px 5px rgba(0, 0, 0, 0.15));
+      transition: transform 0.3s ease;
+    }
+
+    .brand-link:hover .brand-logo-svg {
+      transform: rotate(3deg) scale(1.04);
+    }
+
+    .brand-text-block {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-title {
+      font-size: 1.15rem;
+      font-weight: 900;
+      letter-spacing: -0.3px;
+      color: var(--color-navy-dark);
+      line-height: 1.2;
+    }
+
+    .brand-title span.highlight-red {
+      color: var(--color-primary-red);
+    }
+
+    .brand-subtitle {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--color-royal-blue);
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    /* Navigation Links */
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      list-style: none;
+      gap: 0.4rem;
+    }
+
+    .nav-item {
+      position: relative;
+    }
+
+    .nav-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      padding: 0.55rem 1rem;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--color-text-main);
+      border-radius: var(--radius-full);
+      transition: var(--transition-smooth);
+    }
+
+    .nav-link:hover {
+      color: var(--color-primary-red);
+      background-color: rgba(230, 30, 42, 0.05);
+    }
+
+    /* Active Pill */
+    .nav-link.active-pill {
+      background-color: var(--color-primary-red);
+      color: var(--color-white);
+      box-shadow: 0 2px 8px rgba(230, 30, 42, 0.35);
+    }
+
+    .nav-link.active-pill:hover {
+      background-color: var(--color-primary-red-hover);
+      color: var(--color-white);
+    }
+
+    /* Dropdown Chevron */
+    .nav-link .dropdown-icon {
+      width: 12px;
+      height: 12px;
+      transition: transform 0.25s ease;
+    }
+
+    .dropdown-container:hover .dropdown-icon {
+      transform: rotate(180deg);
+    }
+
+    /* Courses Dropdown Menu */
+    .dropdown-menu {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      min-width: 270px;
+      background-color: var(--color-white);
+      border-radius: var(--radius-md);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      padding: 0.6rem 0;
+      list-style: none;
+      z-index: 1000;
+      margin-top: 0.5rem;
+
+      /* Dropdown hidden by default, toggled via JS mouseenter/mouseleave or CSS hover */
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(10px);
+      transition: all 0.25s cubic-bezier(0.165, 0.84, 0.44, 1);
+      pointer-events: none;
+    }
+
+    /* JS Class toggled via mouseenter/mouseleave */
+    .dropdown-menu.show-dropdown,
+    .dropdown-container:hover .dropdown-menu,
+    .dropdown-container:focus-within .dropdown-menu {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+
+    .dropdown-item a {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.65rem 1.25rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--color-text-main);
+      transition: var(--transition-smooth);
+    }
+
+    .dropdown-item a:hover {
+      background-color: var(--color-tint-bg);
+      color: var(--color-primary-red);
+      padding-left: 1.5rem;
+    }
+
+    .dropdown-item .item-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--color-royal-blue);
+      flex-shrink: 0;
+      transition: var(--transition-smooth);
+    }
+
+    .dropdown-item a:hover .item-dot {
+      background: var(--color-primary-red);
+      transform: scale(1.3);
+    }
+
+    /* Header Right: Working Search Input & Apply CTA */
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    .search-box {
+      display: flex;
+      align-items: center;
+      background: var(--color-tint-bg);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-full);
+      padding: 0.35rem 0.6rem 0.35rem 0.9rem;
+      transition: var(--transition-smooth);
+    }
+
+    .search-box:focus-within {
+      border-color: var(--color-sky-blue);
+      background: var(--color-white);
+      box-shadow: 0 0 0 3px rgba(30, 136, 229, 0.15);
+    }
+
+    .search-input {
+      border: none;
+      background: transparent;
+      outline: none;
+      font-size: 0.85rem;
+      width: 140px;
+      color: var(--color-text-main);
+      transition: width 0.3s ease;
+    }
+
+    .search-input:focus {
+      width: 170px;
+    }
+
+    .search-btn {
+      background: var(--color-navy-dark);
+      border: none;
+      color: var(--color-white);
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: var(--transition-smooth);
+    }
+
+    .search-btn:hover {
+      background: var(--color-primary-red);
+    }
+
+    .search-btn svg {
+      width: 13px;
+      height: 13px;
+      fill: currentColor;
+    }
+
+    /* Mobile Menu Toggle (Pure CSS Trigger) */
+    .mobile-menu-checkbox {
+      display: none;
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      width: 36px;
+      height: 36px;
+      background: var(--color-tint-bg);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      gap: 5px;
+    }
+
+    .mobile-menu-btn span {
+      display: block;
+      width: 20px;
+      height: 2px;
+      background-color: var(--color-navy-dark);
+      border-radius: 2px;
+      transition: var(--transition-smooth);
+    }
+
+    /* ============================================================
+       2. HERO BANNER
+       ============================================================ */
+    .hero-banner {
+      position: relative;
+      background: linear-gradient(135deg, var(--color-navy-dark) 0%, var(--color-navy-slate) 100%);
+      color: var(--color-white);
+      padding: 5.5rem 0 7rem;
+      overflow: hidden;
+    }
+
+    /* Skyline & Educational Silhouette Background */
+    .hero-skyline-bg {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      opacity: 0.12;
+      background-image:
+        radial-gradient(circle at 80% 20%, rgba(230, 30, 42, 0.25) 0%, transparent 40%),
+        radial-gradient(circle at 20% 70%, rgba(30, 136, 229, 0.3) 0%, transparent 45%);
+    }
+
+    .hero-svg-silhouette {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 180px;
+      opacity: 0.15;
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 850px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    /* Translucent Floating Badges */
+    .hero-badges-strip {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0.35rem 0.9rem;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(8px);
+      border-radius: var(--radius-full);
+      color: var(--color-text-light);
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .hero-badge .badge-icon {
+      color: #F8BBD0;
+    }
+
+    .hero-headline {
+      font-size: 3.25rem;
+      font-weight: 900;
+      line-height: 1.15;
+      letter-spacing: -1px;
+      margin-bottom: 1.25rem;
+      text-transform: uppercase;
+      text-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    }
+
+    .hero-headline span.gradient-text {
+      background: linear-gradient(90deg, #FFFFFF 0%, #F7B9C4 50%, #90CAF9 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-subtitle {
+      font-size: 1.15rem;
+      line-height: 1.7;
+      color: #CBD5E1;
+      max-width: 720px;
+      margin: 0 auto 2.5rem;
+      font-weight: 400;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-cta-red {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background-color: var(--color-primary-red);
+      color: var(--color-white);
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: 0.5px;
+      padding: 0.9rem 2.25rem;
+      border-radius: var(--radius-full);
+      box-shadow: 0 8px 25px rgba(230, 30, 42, 0.45);
+      transition: var(--transition-smooth);
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-cta-red:hover {
+      background-color: var(--color-primary-red-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 30px rgba(230, 30, 42, 0.6);
+      color: var(--color-white);
+    }
+
+    .btn-cta-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background-color: transparent;
+      color: var(--color-white);
+      border: 2px solid rgba(255, 255, 255, 0.35);
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: 0.5px;
+      padding: 0.85rem 2rem;
+      border-radius: var(--radius-full);
+      backdrop-filter: blur(4px);
+      transition: var(--transition-smooth);
+    }
+
+    .btn-cta-outline:hover {
+      background-color: rgba(255, 255, 255, 0.15);
+      border-color: var(--color-white);
+      transform: translateY(-2px);
+    }
+
+    /* Bottom Centered Sky-Blue Pill Badge Overlapping Section Below */
+    .hero-overlapping-badge-wrap {
+      position: absolute;
+      bottom: -22px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 10;
+    }
+
+    .hero-overlapping-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--color-sky-blue);
+      color: var(--color-white);
+      font-size: 0.85rem;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 0.65rem 2.25rem;
+      border-radius: var(--radius-full);
+      box-shadow: 0 6px 20px rgba(30, 136, 229, 0.4);
+      border: 3px solid var(--color-white);
+      transition: var(--transition-smooth);
+    }
+
+    .hero-overlapping-badge:hover {
+      background: var(--color-sky-blue-hover);
+      transform: translateY(-2px);
+    }
+
+    /* ============================================================
+       3. OUR COURSES (4-COLUMN GRID ON WHITE BACKGROUND)
+       ============================================================ */
+    .courses-section {
+      background-color: var(--color-white);
+      padding: 6.5rem 0 5rem;
+      position: relative;
+    }
+
+    .courses-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.75rem;
+    }
+
+    .course-card {
+      background-color: var(--color-white);
+      border-radius: var(--radius-lg);
+      padding: 2.25rem 1.5rem;
+      text-align: center;
+      border: 1px solid var(--color-border);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transition: var(--transition-smooth);
+      position: relative;
+    }
+
+    .course-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-lg);
+      border-color: rgba(30, 136, 229, 0.3);
+    }
+
+    /* Circular Gradient-Ringed Icon */
+    .course-icon-ring {
+      width: 82px;
+      height: 82px;
+      border-radius: 50%;
+      padding: 4px;
+      background: linear-gradient(135deg, var(--color-primary-red) 0%, #FFFFFF 50%, var(--color-sky-blue) 100%);
+      margin-bottom: 1.5rem;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition-smooth);
+    }
+
+    .course-card:hover .course-icon-ring {
+      transform: scale(1.08) rotate(5deg);
+      box-shadow: 0 8px 22px rgba(230, 30, 42, 0.25);
+    }
+
+    .course-icon-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background: var(--color-tint-bg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .course-icon-inner svg {
+      width: 36px;
+      height: 36px;
+      fill: var(--color-navy-dark);
+      transition: var(--transition-smooth);
+    }
+
+    .course-card:hover .course-icon-inner svg {
+      fill: var(--color-primary-red);
+    }
+
+    .course-card-badge {
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--color-royal-blue);
+      background: rgba(21, 101, 192, 0.08);
+      padding: 0.25rem 0.65rem;
+      border-radius: var(--radius-full);
+      margin-bottom: 0.75rem;
+    }
+
+    .course-title {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--color-navy-dark);
+      margin-bottom: 0.75rem;
+      line-height: 1.3;
+    }
+
+    .course-desc {
+      font-size: 0.9rem;
+      color: var(--color-text-muted);
+      line-height: 1.55;
+      margin-bottom: 1.5rem;
+      flex-grow: 1;
+    }
+
+    .course-tags {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.4rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .course-tag {
+      font-size: 0.7rem;
+      background: var(--color-tint-bg);
+      color: var(--color-text-main);
+      padding: 0.15rem 0.5rem;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+    }
+
+    .course-details-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      color: var(--color-primary-red);
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 0.45rem 1.2rem;
+      border-radius: var(--radius-full);
+      border: 1px solid rgba(230, 30, 42, 0.25);
+      background: rgba(230, 30, 42, 0.03);
+      transition: var(--transition-smooth);
+    }
+
+    .course-details-link:hover {
+      background: var(--color-primary-red);
+      color: var(--color-white);
+      border-color: var(--color-primary-red);
+      box-shadow: 0 4px 12px rgba(230, 30, 42, 0.35);
+    }
+
+    /* ============================================================
+       FOUNDER'S VISION & SPEECH (RESPONSIVE SECTION)
+       ============================================================ */
+    .founder-section {
+      background: var(--color-tint-bg);
+      padding: 5.5rem 0;
+      border-top: 1px solid var(--color-border);
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .founder-grid {
+      display: grid;
+      grid-template-columns: 340px 1fr;
+      gap: 3.5rem;
+      align-items: center;
+    }
+
+    .founder-card {
+      background: var(--color-white);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-md);
+      border: 1px solid rgba(0, 0, 0, 0.05);
+      text-align: center;
+      position: relative;
+    }
+
+    .founder-img-wrapper {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      margin-bottom: 1.25rem;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+      border: 3px solid var(--color-white);
+      background: linear-gradient(135deg, #1E2D3D 0%, #263545 100%);
+    }
+
+    .founder-portrait-img {
+      width: 100%;
+      height: 360px;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .founder-card:hover .founder-portrait-img {
+      transform: scale(1.03);
+    }
+
+    .founder-name {
+      font-size: 1.4rem;
+      font-weight: 900;
+      color: var(--color-navy-dark);
+      margin-bottom: 0.25rem;
+    }
+
+    .founder-role {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--color-primary-red);
+      margin-bottom: 0.85rem;
+      letter-spacing: 0.5px;
+    }
+
+    .founder-banner-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--color-royal-blue);
+      background: rgba(21, 101, 192, 0.08);
+      padding: 0.4rem 1rem;
+      border-radius: var(--radius-full);
+      transition: var(--transition-smooth);
+    }
+
+    .founder-banner-btn:hover {
+      background: var(--color-royal-blue);
+      color: var(--color-white);
+    }
+
+    /* Founder Speech & Quote */
+    .founder-speech-box {
+      background: var(--color-white);
+      border-radius: var(--radius-lg);
+      padding: 2.75rem 3rem;
+      box-shadow: var(--shadow-sm);
+      border-left: 6px solid var(--color-primary-red);
+      position: relative;
+    }
+
+    .quote-icon-svg {
+      width: 48px;
+      height: 48px;
+      fill: rgba(230, 30, 42, 0.12);
+      position: absolute;
+      top: 1.5rem;
+      right: 2rem;
+    }
+
+    .founder-headline {
+      font-size: 1.75rem;
+      font-weight: 800;
+      color: var(--color-navy-dark);
+      margin-bottom: 1.25rem;
+      line-height: 1.3;
+    }
+
+    .founder-speech-text p {
+      font-size: 1rem;
+      color: var(--color-text-main);
+      line-height: 1.75;
+      margin-bottom: 1.15rem;
+    }
+
+    .founder-speech-text p.highlight-quote {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--color-royal-blue);
+      background: rgba(21, 101, 192, 0.05);
+      padding: 0.75rem 1.25rem;
+      border-radius: var(--radius-sm);
+      border-left: 3px solid var(--color-royal-blue);
+    }
+
+    .founder-stats-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+      margin-top: 2rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--color-border);
+    }
+
+    .founder-stat-item {
+      text-align: center;
+    }
+
+    .founder-stat-num {
+      font-size: 1.6rem;
+      font-weight: 900;
+      color: var(--color-primary-red);
+      line-height: 1.1;
+    }
+
+    .founder-stat-lbl {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--color-text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    /* ============================================================
+       4. OUR ACADEMIC MILESTONES (DARK NAVY SECTION)
+       ============================================================ */
+    .milestones-section {
+      background-color: var(--color-navy-dark);
+      color: var(--color-white);
+      padding: 5.5rem 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .milestones-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 3rem;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+
+    .milestones-header-left h2 {
+      font-size: 2.25rem;
+      font-weight: 900;
+      color: var(--color-white);
+      margin-bottom: 0.5rem;
+    }
+
+    .milestones-header-left p {
+      font-size: 1.05rem;
+      color: #94A3B8;
+      max-width: 550px;
+    }
+
+    .btn-more-highlights {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background-color: var(--color-sky-blue);
+      color: var(--color-white);
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 0.75rem 1.75rem;
+      border-radius: var(--radius-full);
+      box-shadow: 0 4px 15px rgba(30, 136, 229, 0.4);
+      transition: var(--transition-smooth);
+    }
+
+    .btn-more-highlights:hover {
+      background-color: var(--color-sky-blue-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(30, 136, 229, 0.6);
+      color: var(--color-white);
+    }
+
+    .milestones-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+    }
+
+    .milestone-card {
+      background-color: var(--color-navy-slate);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--color-border-dark);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+      display: flex;
+      flex-direction: column;
+      transition: var(--transition-smooth);
+    }
+
+    .milestone-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--color-sky-blue);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+    }
+
+    .milestone-img-wrap {
+      position: relative;
+      height: 220px;
+      overflow: hidden;
+      background: #111A22;
+    }
+
+    .milestone-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+      transition: transform 0.5s ease;
+    }
+
+    .milestone-card:hover .milestone-img {
+      transform: scale(1.06);
+    }
+
+    .milestone-badge-tag {
+      position: absolute;
+      top: 1rem;
+      left: 1rem;
+      background: var(--color-primary-red);
+      color: var(--color-white);
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      padding: 0.25rem 0.75rem;
+      border-radius: var(--radius-full);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    }
+
+    .milestone-content {
+      padding: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .milestone-title {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--color-white);
+      margin-bottom: 0.75rem;
+      line-height: 1.3;
+    }
+
+    .milestone-desc {
+      font-size: 0.9rem;
+      color: #94A3B8;
+      line-height: 1.6;
+      margin-bottom: 1.5rem;
+      flex-grow: 1;
+    }
+
+    .milestone-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      color: var(--color-sky-blue);
+      font-weight: 700;
+      font-size: 0.9rem;
+      transition: var(--transition-smooth);
+    }
+
+    .milestone-link:hover {
+      color: #90CAF9;
+      transform: translateX(4px);
+    }
+
+    /* ============================================================
+       5. WHAT WE OFFER (4-COLUMN GRID ON LIGHT TINT BACKGROUND)
+       ============================================================ */
+    .offer-section {
+      background-color: var(--color-tint-bg);
+      padding: 5.5rem 0;
+    }
+
+    .offer-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.75rem;
+    }
+
+    .offer-card {
+      background: var(--color-white);
+      border-radius: var(--radius-lg);
+      padding: 2.25rem 1.5rem;
+      border: 1px solid var(--color-border);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      transition: var(--transition-smooth);
+    }
+
+    .offer-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--color-royal-blue);
+    }
+
+    .offer-icon-box {
+      width: 58px;
+      height: 58px;
+      border-radius: var(--radius-md);
+      background: rgba(21, 101, 192, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.5rem;
+      transition: var(--transition-smooth);
+    }
+
+    .offer-card:hover .offer-icon-box {
+      background: var(--color-royal-blue);
+    }
+
+    .offer-icon-box svg {
+      width: 28px;
+      height: 28px;
+      fill: var(--color-royal-blue);
+      transition: var(--transition-smooth);
+    }
+
+    .offer-card:hover .offer-icon-box svg {
+      fill: var(--color-white);
+    }
+
+    .offer-card-title {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--color-navy-dark);
+      margin-bottom: 0.75rem;
+      line-height: 1.3;
+    }
+
+    .offer-card-desc {
+      font-size: 0.9rem;
+      color: var(--color-text-muted);
+      line-height: 1.6;
+      margin-bottom: 1.5rem;
+      flex-grow: 1;
+    }
+
+    .offer-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      padding: 0.5rem 1.25rem;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--color-royal-blue);
+      background: rgba(21, 101, 192, 0.08);
+      border-radius: var(--radius-full);
+      border: none;
+      cursor: pointer;
+      align-self: flex-start;
+      transition: var(--transition-smooth);
+    }
+
+    .offer-btn:hover {
+      background: var(--color-royal-blue);
+      color: var(--color-white);
+    }
+
+    .offer-link-more {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--color-primary-red);
+      transition: var(--transition-smooth);
+      align-self: flex-start;
+    }
+
+    .offer-link-more:hover {
+      color: var(--color-primary-red-hover);
+      transform: translateX(4px);
+    }
+
+    /* ============================================================
+       6. TESTIMONIALS (WHITE SECTION)
+       ============================================================ */
+    .testimonials-section {
+      background-color: var(--color-white);
+      padding: 5.5rem 0;
+    }
+
+    .featured-testimonial-box {
+      max-width: 850px;
+      margin: 0 auto 3.5rem;
+      background: var(--color-tint-bg);
+      border-radius: var(--radius-lg);
+      padding: 3rem;
+      text-align: center;
+      position: relative;
+      border: 1px solid var(--color-border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .featured-quote-icon {
+      width: 42px;
+      height: 42px;
+      fill: var(--color-primary-red);
+      opacity: 0.3;
+      margin-bottom: 1rem;
+    }
+
+    .featured-testimonial-text {
+      font-size: 1.25rem;
+      font-weight: 500;
+      line-height: 1.8;
+      color: var(--color-navy-dark);
+      font-style: italic;
+      margin-bottom: 1.75rem;
+    }
+
+    .featured-author-name {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--color-primary-red);
+      margin-bottom: 0.25rem;
+    }
+
+    .featured-author-role {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--color-text-muted);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .testimonial-avatars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    .avatar-card {
+      background: var(--color-white);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      padding: 1.75rem 1.25rem;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition-smooth);
+    }
+
+    .avatar-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--color-sky-blue);
+    }
+
+    .avatar-circle {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      margin: 0 auto 1rem;
+      padding: 3px;
+      background: linear-gradient(135deg, var(--color-primary-red), var(--color-sky-blue));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .avatar-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background: var(--color-navy-dark);
+      color: var(--color-white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 1.1rem;
+    }
+
+    .avatar-name {
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--color-navy-dark);
+      margin-bottom: 0.2rem;
+    }
+
+    .avatar-course {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--color-royal-blue);
+      text-transform: uppercase;
+      margin-bottom: 0.75rem;
+    }
+
+    .avatar-quote {
+      font-size: 0.85rem;
+      color: var(--color-text-muted);
+      line-height: 1.5;
+      font-style: italic;
+    }
+
+    /* ============================================================
+       7. DARK NAVY FOOTER (4 COLUMNS)
+       ============================================================ */
+    .main-footer {
+      background-color: var(--color-footer-navy);
+      color: var(--color-text-light);
+      padding: 5rem 0 2rem;
+      border-top: 4px solid var(--color-primary-red);
+      position: relative;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 2.5rem;
+      margin-bottom: 3.5rem;
+    }
+
+    .footer-col-title {
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      color: var(--color-white);
+      margin-bottom: 1.5rem;
+      position: relative;
+      padding-bottom: 0.65rem;
+    }
+
+    .footer-col-title::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 35px;
+      height: 3px;
+      background: var(--color-primary-red);
+      border-radius: var(--radius-full);
+    }
+
+    /* Footer Col 1: Latest Updates */
+    .footer-updates-list {
+      list-style: none;
+    }
+
+    .footer-update-item {
+      margin-bottom: 1rem;
+      padding-bottom: 0.85rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .footer-update-item:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .footer-update-link {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #CBD5E1;
+      display: block;
+      line-height: 1.4;
+      margin-bottom: 0.25rem;
+    }
+
+    .footer-update-link:hover {
+      color: var(--color-white);
+      padding-left: 4px;
+    }
+
+    .footer-update-time {
+      font-size: 0.75rem;
+      color: #94A3B8;
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    /* Footer Col 2: Newsletter */
+    .footer-newsletter-text {
+      font-size: 0.9rem;
+      color: #94A3B8;
+      line-height: 1.6;
+      margin-bottom: 1.25rem;
+    }
+
+    .newsletter-form {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .newsletter-input {
+      width: 100%;
+      padding: 0.75rem 1rem;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: var(--radius-sm);
+      color: var(--color-white);
+      outline: none;
+      font-size: 0.9rem;
+      transition: var(--transition-smooth);
+    }
+
+    .newsletter-input:focus {
+      border-color: var(--color-sky-blue);
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .newsletter-btn {
+      background: var(--color-primary-red);
+      color: var(--color-white);
+      border: none;
+      padding: 0.75rem;
+      border-radius: var(--radius-sm);
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: var(--transition-smooth);
+    }
+
+    .newsletter-btn:hover {
+      background: var(--color-primary-red-hover);
+    }
+
+    /* Footer Col 3: Upcoming Events */
+    .footer-event-mini-card {
+      display: flex;
+      gap: 0.85rem;
+      align-items: center;
+      margin-bottom: 1rem;
+      padding: 0.65rem;
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      transition: var(--transition-smooth);
+    }
+
+    .footer-event-mini-card:hover {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.15);
+    }
+
+    .event-mini-thumb {
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius-sm);
+      background: var(--color-royal-blue);
+      color: var(--color-white);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-weight: 800;
+    }
+
+    .event-mini-thumb .thumb-day {
+      font-size: 1rem;
+      line-height: 1;
+    }
+
+    .event-mini-thumb .thumb-month {
+      font-size: 0.6rem;
+      text-transform: uppercase;
+    }
+
+    .event-mini-info h4 {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--color-white);
+      line-height: 1.3;
+      margin-bottom: 0.15rem;
+    }
+
+    .event-mini-info p {
+      font-size: 0.75rem;
+      color: #94A3B8;
+    }
+
+    /* Footer Col 4: Contact Us */
+    .footer-contact-list {
+      list-style: none;
+      margin-bottom: 1.5rem;
+    }
+
+    .footer-contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      font-size: 0.9rem;
+      color: #CBD5E1;
+      margin-bottom: 0.85rem;
+      line-height: 1.5;
+    }
+
+    .footer-contact-item svg {
+      width: 16px;
+      height: 16px;
+      fill: var(--color-sky-blue);
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+
+    /* ESTD. 2017 Badge */
+    .estd-badge-container {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 0.5rem 1.25rem;
+      border-radius: var(--radius-full);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    }
+
+    .estd-badge-container span {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #94A3B8;
+      letter-spacing: 1.5px;
+    }
+
+    .estd-badge-container strong {
+      font-size: 1.05rem;
+      font-weight: 900;
+      color: var(--color-white);
+      letter-spacing: 1px;
+    }
+
+    /* Footer Bottom Bar */
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding-top: 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.85rem;
+      color: #94A3B8;
+    }
+
+    .footer-bottom-links {
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    .footer-bottom-links a:hover {
+      color: var(--color-white);
+    }
+
+    /* ============================================================
+       PURE CSS :target MODALS (100% WORKING POPUPS)
+       ============================================================ */
+    .modal-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(15, 23, 42, 0.75);
+      backdrop-filter: blur(4px);
+      z-index: 2000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+
+      /* Hidden by default */
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+
+    /* Active State via pure CSS :target selector */
+    .modal-overlay:target {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .modal-card {
+      background: var(--color-white);
+      color: var(--color-navy-dark);
+      border-radius: var(--radius-lg);
+      max-width: 600px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 2.5rem;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+      position: relative;
+      transform: scale(0.92);
+      transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .modal-overlay:target .modal-card {
+      transform: scale(1);
+    }
+
+    .modal-close-btn {
+      position: absolute;
+      top: 1.25rem;
+      right: 1.25rem;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--color-tint-bg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      color: var(--color-text-main);
+      font-weight: 700;
+      transition: var(--transition-smooth);
+    }
+
+    .modal-close-btn:hover {
+      background: var(--color-primary-red);
+      color: var(--color-white);
+    }
+
+    .modal-badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--color-royal-blue);
+      background: rgba(21, 101, 192, 0.08);
+      padding: 0.25rem 0.75rem;
+      border-radius: var(--radius-full);
+      margin-bottom: 0.75rem;
+    }
+
+    .modal-title {
+      font-size: 1.75rem;
+      font-weight: 900;
+      color: var(--color-navy-dark);
+      margin-bottom: 1rem;
+    }
+
+    .modal-body {
+      font-size: 0.95rem;
+      line-height: 1.7;
+      color: var(--color-text-main);
+      margin-bottom: 1.75rem;
+    }
+
+    .modal-body ul {
+      margin: 1rem 0 1rem 1.25rem;
+    }
+
+    .modal-body li {
+      margin-bottom: 0.5rem;
+    }
+
+    .modal-actions {
+      display: flex;
+      gap: 1rem;
+      justify-content: flex-end;
+      flex-wrap: wrap;
+    }
+
+    /* Modal Admission Form Styling */
+    .enroll-form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .form-group.full-width {
+      grid-column: span 2;
+    }
+
+    .form-label {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--color-navy-dark);
+    }
+
+    .form-input,
+    .form-select {
+      padding: 0.65rem 0.85rem;
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-sm);
+      font-size: 0.9rem;
+      outline: none;
+      transition: var(--transition-smooth);
+    }
+
+    .form-input:focus,
+    .form-select:focus {
+      border-color: var(--color-sky-blue);
+      box-shadow: 0 0 0 3px rgba(30, 136, 229, 0.15);
+    }
+
+    /* ============================================================
+       RESPONSIVE BREAKPOINTS
+       ============================================================ */
+    @media (max-width: 1024px) {
+
+      .courses-grid,
+      .offer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .milestones-grid {
+        grid-template-columns: 1fr;
+        max-width: 550px;
+        margin: 0 auto;
+      }
+
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .founder-grid {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+      }
+
+      .founder-card {
+        max-width: 400px;
+        margin: 0 auto;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .top-header-inner {
+        flex-direction: column;
+        text-align: center;
+        gap: 0.5rem;
+      }
+
+      .top-info-left {
+        justify-content: center;
+      }
+
+      .nav-menu {
+        display: none;
+      }
+
+      .mobile-menu-btn {
+        display: flex;
+      }
+
+      /* Mobile Menu Toggle via Checkbox */
+      .mobile-menu-checkbox:checked~.nav-menu {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: var(--color-white);
+        box-shadow: var(--shadow-lg);
+        padding: 1.25rem;
+        gap: 0.75rem;
+        border-top: 1px solid var(--color-border);
+      }
+
+      .mobile-menu-checkbox:checked~.nav-menu .dropdown-menu {
+        position: static;
+        box-shadow: none;
+        border: none;
+        padding-left: 1rem;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        pointer-events: auto;
+      }
+
+      .hero-headline {
+        font-size: 2.25rem;
+      }
+
+      .courses-grid,
+      .offer-grid,
+      .footer-grid,
+      .testimonial-avatars-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .enroll-form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .form-group.full-width {
+        grid-column: span 1;
+      }
+
+      .founder-speech-box {
+        padding: 1.75rem 1.5rem;
+      }
+
+      .founder-stats-strip {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .search-box {
+        display: none;
+        /* Keep clean on small mobile */
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ============================================================
+       TOP HEADER BAR
+       ============================================================ -->
+  <div class="top-header-bar">
+    <div class="container top-header-inner">
+      <div class="top-info-left">
+        <span class="top-info-item">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+          </svg>
+          Assu Goth, Malir City, Karachi
+        </span>
+        <span class="top-info-item">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+          </svg>
+          0322-2192266 / 0309-6494721
+        </span>
+        <span class="top-info-item">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+          </svg>
+          info@apexeducation.com
+        </span>
+      </div>
+      <div class="top-info-right">
+        <span>Since 2017 • Defeating Illiteracy</span>
+        <a href="#enroll" class="top-badge-pill">
+          <span>Admissions Open</span> &rarr;
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       MAIN HEADER & NAVIGATION
+       ============================================================ -->
+  <header class="main-header">
+    <div class="container navbar">
+
+      <!-- Brand Logo + Name -->
+      <a href="#" class="brand-link" title="Apex Education Forum">
+        <!-- Recreated Clean Circular Emblem Logo via Inline SVG -->
+        <svg class="brand-logo-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <!-- Metallic Red-White-Blue Gradient Outer Ring -->
+            <linearGradient id="metallicRingGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#C2185B" />
+              <stop offset="22%" stop-color="#E61E2A" />
+              <stop offset="46%" stop-color="#FFFFFF" />
+              <stop offset="70%" stop-color="#29B6F6" />
+              <stop offset="100%" stop-color="#1565C0" />
+            </linearGradient>
+            <!-- Soft Blush Pink Emblem Fill -->
+            <radialGradient id="pinkInnerBg" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#FFDCE6" />
+              <stop offset="75%" stop-color="#F8BBD0" />
+              <stop offset="100%" stop-color="#F48FB1" />
+            </radialGradient>
+          </defs>
+
+          <!-- Outer Metallic Ring & Soft Pink Circular Base -->
+          <circle cx="100" cy="100" r="95" stroke="url(#metallicRingGrad)" stroke-width="7" fill="url(#pinkInnerBg)" />
+          <circle cx="100" cy="100" r="91" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="1.5" fill="none" />
+
+          <!-- Stylized Red "A" with Upward Checkmark Swoosh -->
+          <g fill="#E61E2A">
+            <!-- Left Stem & Serif -->
+            <path
+              d="M 44 107 L 62 107 L 57 103 L 64 85 L 75 58 L 79 58 L 90 85 L 94 103 L 89 107 L 105 107 L 100 103 L 93 88 L 68 88 L 60 103 Z" />
+            <polygon points="77,66 84,82 70,82" fill="#F8BBD0" />
+            <!-- Upward Dynamic Checkmark Swoosh Crossbar -->
+            <path d="M 43 92 Q 65 91 76 90 L 118 70 Q 88 84 68 96 Z" />
+          </g>
+
+          <!-- Royal Blue "Pex" -->
+          <text x="91" y="106"
+            font-family="-apple-system, BlinkMacSystemFont, 'Montserrat', 'Segoe UI', Arial, sans-serif"
+            font-weight="900" font-size="29" fill="#1565C0" letter-spacing="-0.5">Pex</text>
+
+          <!-- Black "EDUCATION FORUM" Subtitle -->
+          <text x="100" y="119" text-anchor="middle"
+            font-family="-apple-system, BlinkMacSystemFont, 'Montserrat', 'Segoe UI', Arial, sans-serif"
+            font-weight="800" font-size="7.5" letter-spacing="3.2" fill="#1A1A1A">EDUCATION FORUM</text>
+
+          <!-- Small Fountain Pen Nib Icon on the Right -->
+          <g transform="translate(145, 83) rotate(-35)">
+            <!-- Barrel (Royal Blue) -->
+            <path d="M -4 -16 L 4 -16 L 3 -3 L -3 -3 Z" fill="#1565C0" />
+            <rect x="-4.5" y="-18" width="9" height="2" fill="#FFFFFF" />
+            <rect x="-3" y="-3" width="6" height="2" fill="#FFFFFF" />
+            <!-- Nib (Crimson Red) -->
+            <path d="M -3 -1 L 3 -1 L 2 7 L 0 12 L -2 7 Z" fill="#E61E2A" />
+            <!-- Slit & Breather Hole -->
+            <circle cx="0" cy="4" r="0.8" fill="#FFFFFF" />
+            <line x1="0" y1="4" x2="0" y2="12" stroke="#FFFFFF" stroke-width="0.6" />
+          </g>
+
+          <!-- "SINCE 2017" at Bottom -->
+          <text x="100" y="141" text-anchor="middle"
+            font-family="-apple-system, BlinkMacSystemFont, 'Montserrat', 'Segoe UI', Arial, sans-serif"
+            font-weight="700" font-size="7.5" letter-spacing="4.8" fill="#222222">SINCE 2017</text>
+        </svg>
+
+        <div class="brand-text-block">
+          <span class="brand-title"><span class="highlight-red">APEX</span> EDUCATION FORUM</span>
+          <span class="brand-subtitle">Since 2017 • Malir Karachi</span>
+        </div>
+      </a>
+
+      <!-- Mobile Menu Checkbox Toggle -->
+      <input type="checkbox" id="mobile-toggle" class="mobile-menu-checkbox">
+      <label for="mobile-toggle" class="mobile-menu-btn" aria-label="Toggle Navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <!-- Center Navigation Links -->
+      <nav class="nav-menu">
+        <li class="nav-item">
+          <a href="#" class="nav-link active-pill">Home</a>
+        </li>
+        <!-- Courses with Dropdown (Triggered by JS mouseenter/mouseleave) -->
+        <li class="nav-item dropdown-container" id="nav-courses">
+          <a href="#courses" class="nav-link">
+            Courses
+            <svg class="dropdown-icon" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M7 10l5 5 5-5z" />
+            </svg>
+          </a>
+          <ul class="dropdown-menu" id="courses-dropdown">
+            <li class="dropdown-item">
+              <a href="#web-dev">
+                <span class="item-dot"></span>
+                <span>Web Development</span>
+              </a>
+            </li>
+            <li class="dropdown-item">
+              <a href="#app-ai">
+                <span class="item-dot"></span>
+                <span>App Development Using AI</span>
+              </a>
+            </li>
+            <li class="dropdown-item">
+              <a href="#basic-computer">
+                <span class="item-dot"></span>
+                <span>Basic Computer</span>
+              </a>
+            </li>
+            <li class="dropdown-item">
+              <a href="#english-lang">
+                <span class="item-dot"></span>
+                <span>English Language</span>
+              </a>
+            </li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a href="#milestones" class="nav-link">Milestones</a>
+        </li>
+        <li class="nav-item">
+          <a href="#about" class="nav-link">About Us</a>
+        </li>
+        <li class="nav-item">
+          <a href="#contact" class="nav-link">Contact</a>
+        </li>
+        <li class="nav-item">
+          <a href="#blog" class="nav-link">Blog</a>
+        </li>
+      </nav>
+
+      <!-- Right: Working Search Input and Search Button -->
+      <div class="header-actions">
+        <form class="search-box" action="#search-modal" method="GET">
+          <input type="text" name="q" class="search-input" placeholder="Search courses..." required>
+          <button type="submit" class="search-btn" title="Search Apex Forum">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+            </svg>
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ============================================================
+       2. HERO BANNER
+       ============================================================ -->
+  <section class="hero-banner">
+    <!-- Skyline & Silhouette Background -->
+    <div class="hero-skyline-bg"></div>
+    <svg class="hero-svg-silhouette" viewBox="0 0 1200 180" preserveAspectRatio="none"
+      xmlns="http://www.w3.org/2000/svg">
+      <path
+        d="M0,180 L0,120 L40,120 L40,90 L60,90 L60,140 L100,140 L120,60 L140,60 L140,140 L200,140 L220,100 L250,100 L260,180 L350,180 L370,110 L410,110 L430,70 L460,70 L480,180 L600,180 L620,80 L650,80 L670,130 L720,130 L740,50 L770,50 L790,180 L900,180 L930,100 L970,100 L990,150 L1050,150 L1080,75 L1120,75 L1150,180 Z"
+        fill="#FFFFFF" />
+    </svg>
+
+    <div class="container hero-content">
+      <!-- Floating Translucent Badges -->
+      <div class="hero-badges-strip">
+        <span class="hero-badge">
+          <span class="badge-icon">★</span> Established 2017 in Malir
+        </span>
+        <span class="hero-badge">
+          <span class="badge-icon">⚡</span> AI &amp; Tech Driven Learning
+        </span>
+        <span class="hero-badge">
+          <span class="badge-icon">🎓</span> 1,500+ Students Empowered
+        </span>
+        <span class="hero-badge">
+          <span class="badge-icon">🤝</span> Bridging To Public Universities
+        </span>
+      </div>
+
+      <!-- Bold White Headline -->
+      <h1 class="hero-headline">
+        <span class="gradient-text">EMPOWERING MINDS,</span><br>SHAPING FUTURES
+      </h1>
+
+      <!-- Clean Subtitle -->
+      <p class="hero-subtitle">
+        Apex Education Forum has been providing high-impact, practical tech, Web Development, AI App Building, Computer
+        Literacy, and English Language education in Assu Goth, Malir since 2017 to eradicate educational inequality.
+      </p>
+
+      <!-- CTA Buttons -->
+      <div class="hero-cta-group">
+        <a href="#courses" class="btn-cta-red">
+          <span>LEARN MORE</span> &darr;
+        </a>
+        <a href="#enroll" class="btn-cta-outline">
+          <span>ENROLL FOR 2026/2027</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Bottom Centered Sky-Blue Pill Badge Overlapping Section Below -->
+    <div class="hero-overlapping-badge-wrap">
+      <a href="#courses" class="hero-overlapping-badge">
+        OUR SERVICES
+      </a>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       3. OUR COURSES (4-COLUMN GRID ON WHITE BACKGROUND)
+       ============================================================ -->
+  <section class="courses-section" id="courses">
+    <div class="container">
+      <div class="section-title-wrap">
+        <span class="section-badge">Career-Focused Programs</span>
+        <h2 class="section-title">Our Specialized Courses</h2>
+        <div class="title-bar"></div>
+        <p class="section-subtitle">
+          Designed with industry benchmarks to impart high-demand digital proficiencies and career readiness for
+          students in Malir.
+        </p>
+      </div>
+
+      <div class="courses-grid">
+
+        <!-- Course 1: Web Development -->
+        <div class="course-card">
+          <div class="course-icon-ring">
+            <div class="course-icon-inner">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm-5 14H4v-4h11v4zm0-5H4V9h11v4zm5 5h-4V9h4v9z" />
+              </svg>
+            </div>
+          </div>
+          <span class="course-card-badge">Most Enrolled • 3 Months</span>
+          <h3 class="course-title">Web Development</h3>
+          <p class="course-desc">
+            Build modern, mobile-first websites from scratch with HTML5, CSS3, Flexbox, CSS Grid, animations, and deploy
+            real-world portfolio projects.
+          </p>
+          <div class="course-tags">
+            <span class="course-tag">HTML5 &amp; CSS3</span>
+            <span class="course-tag">Responsive Design</span>
+            <span class="course-tag">Portfolio Site</span>
+          </div>
+          <a href="#web-dev" class="course-details-link">Details... &rarr;</a>
+        </div>
+
+        <!-- Course 2: App Development Using AI -->
+        <div class="course-card">
+          <div class="course-icon-ring">
+            <div class="course-icon-inner">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M17 1.01L7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99zM17 19H7V5h10v14zm-1-6h-3V8h-2v5H8l4 4 4-4z" />
+              </svg>
+            </div>
+          </div>
+          <span class="course-card-badge">Next-Gen Tech • 3 Months</span>
+          <h3 class="course-title">App Development Using AI</h3>
+          <p class="course-desc">
+            Harness AI-assisted app building, prompt engineering, rapid UI prototyping, API integration, and create
+            smart functional mobile &amp; web apps.
+          </p>
+          <div class="course-tags">
+            <span class="course-tag">Prompt Engineering</span>
+            <span class="course-tag">AI Workflows</span>
+            <span class="course-tag">Smart UI/UX</span>
+          </div>
+          <a href="#app-ai" class="course-details-link">Details... &rarr;</a>
+        </div>
+
+        <!-- Course 3: Basic Computer -->
+        <div class="course-card">
+          <div class="course-icon-ring">
+            <div class="course-icon-inner">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M20 18c1.1 0 1.99-.9 1.99-2L22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2H0v2h24v-2h-4zM4 6h16v10H4V6z" />
+              </svg>
+            </div>
+          </div>
+          <span class="course-card-badge">Foundational • 2 Months</span>
+          <h3 class="course-title">Basic Computer</h3>
+          <p class="course-desc">
+            Essential digital literacy covering MS Word, Excel, PowerPoint, Windows OS operations, typing speed
+            enhancement, and professional email etiquette.
+          </p>
+          <div class="course-tags">
+            <span class="course-tag">MS Office Suite</span>
+            <span class="course-tag">Touch Typing</span>
+            <span class="course-tag">Digital Skills</span>
+          </div>
+          <a href="#basic-computer" class="course-details-link">Details... &rarr;</a>
+        </div>
+
+        <!-- Course 4: English Language -->
+        <div class="course-card">
+          <div class="course-icon-ring">
+            <div class="course-icon-inner">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z" />
+              </svg>
+            </div>
+          </div>
+          <span class="course-card-badge">Communication • 3 Months</span>
+          <h3 class="course-title">English Language</h3>
+          <p class="course-desc">
+            Master fluent spoken English, sound grammar foundations, accent training, debate participation, and job
+            interview presentation confidence.
+          </p>
+          <div class="course-tags">
+            <span class="course-tag">Spoken English</span>
+            <span class="course-tag">Grammar Mastery</span>
+            <span class="course-tag">Public Speaking</span>
+          </div>
+          <a href="#english-lang" class="course-details-link">Details... &rarr;</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOUNDER'S VISION & SPEECH (RESPONSIVE SECTION)
+       ============================================================ -->
+  <section class="founder-section" id="about">
+    <div class="container">
+      <div class="section-title-wrap">
+        <span class="section-badge">Leadership &amp; Heritage</span>
+        <h2 class="section-title">Founder's Vision &amp; Message</h2>
+        <div class="title-bar"></div>
+        <p class="section-subtitle">
+          The inspiration behind establishing Apex Education Forum in Assu Goth, Malir in 2017.
+        </p>
+      </div>
+
+      <div class="founder-grid">
+
+        <!-- Left: Founder Portrait Card (Responsive Photo) -->
+        <div class="founder-card">
+          <div class="founder-img-wrapper">
+            <img src="founder-portrait.jpg" alt="Hammal Mir - Founder, Apex Education Forum"
+              class="founder-portrait-img">
+          </div>
+          <h3 class="founder-name">Hammal Mir</h3>
+          <p class="founder-role">Founder, Apex Education Forum</p>
+          <a href="#founder-modal" class="founder-banner-btn" title="Click to view original message banner">
+            <svg style="width:14px;height:14px;fill:currentColor" viewBox="0 0 24 24">
+              <path
+                d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z" />
+            </svg>
+            View Original Speech Banner
+          </a>
+        </div>
+
+        <!-- Right: Founder Speech Text Box -->
+        <div class="founder-speech-box">
+          <svg class="quote-icon-svg" viewBox="0 0 24 24">
+            <path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z" />
+          </svg>
+
+          <h3 class="founder-headline">
+            "A mission to bring sustainable change through education in Malir"
+          </h3>
+
+          <div class="founder-speech-text">
+            <p>
+              <strong>Malir</strong> is the largest District and one of the old places of Karachi which is educationally
+              very backward; there are more than twenty leased Goths and an outsized population nearest to an urban
+              society yet the educational ratio is extremely low. Some selected area in Malir such as Assu Goth, Salaar
+              Goth, Dawood Goth and other have deliberately been demoralized and deprived by anti socials.
+            </p>
+            <p class="highlight-quote">
+              "Little drops of water make a mighty ocean and little grains of sand make a vast desert."
+            </p>
+            <p>
+              We have nothing but a noble cause, a mission to bring a sustainable change through education. The facts
+              and figures and analysis prove that the basic tool of change in the society can be brought by education
+              but unfortunately in our social order the low income people cannot provide the quality education to their
+              children. As we know that our country is facing frightening challenges and education is the biggest issue
+              among them so, partly our system is flawed and partly the people lack their responsibility in the domain
+              of education.
+            </p>
+            <p>
+              My friends and I formed this platform <strong>(Apex Education Forum)</strong> in Assu Goth Malir to patch
+              up the lacks of education and bring an environment where deprived children may have a roadmap towards a
+              bright future. Our Team has successfully achieved its goal on bringing many Out-of-Schools-Children to the
+              institute, bridging so many students to different public universities and number youngsters have been
+              provided sports and theatre opportunity in our arena. Apex Education Forum is burning its day and night to
+              defeat the delicate illiteracy in Malir.
+            </p>
+          </div>
+
+          <!-- Impact Metrics Strip -->
+          <div class="founder-stats-strip">
+            <div class="founder-stat-item">
+              <div class="founder-stat-num">1,500+</div>
+              <div class="founder-stat-lbl">Students Reached</div>
+            </div>
+            <div class="founder-stat-item">
+              <div class="founder-stat-num">2017</div>
+              <div class="founder-stat-lbl">Year Founded</div>
+            </div>
+            <div class="founder-stat-item">
+              <div class="founder-stat-num">20+</div>
+              <div class="founder-stat-lbl">Leased Goths Served</div>
+            </div>
+            <div class="founder-stat-item">
+              <div class="founder-stat-num">100%</div>
+              <div class="founder-stat-lbl">Mission Driven</div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       4. OUR ACADEMIC MILESTONES (DARK NAVY SECTION)
+       ============================================================ */ -->
+  <section class="milestones-section" id="milestones">
+    <div class="container">
+
+      <!-- Milestones Header -->
+      <div class="milestones-header">
+        <div class="milestones-header-left">
+          <span class="section-badge badge-white">Proven Track Record</span>
+          <h2>Our Academic Milestones</h2>
+          <p>
+            Glimpses into our classrooms, certificate distributions, interactive seminars, and student milestones in
+            Assu Goth, Malir.
+          </p>
+        </div>
+        <a href="#milestones-modal" class="btn-more-highlights">
+          <span>More Highlights</span> &rarr;
+        </a>
+      </div>
+
+      <!-- 3-Column Showcase Cards with Actual Photos -->
+      <div class="milestones-grid">
+
+        <!-- Showcase 1: Topper Students -->
+        <div class="milestone-card">
+          <div class="milestone-img-wrap">
+            <img src="558288027_1292352779571166_5513082805964387810_n.jpg"
+              alt="Topper Students and Certificate Distribution" class="milestone-img">
+            <span class="milestone-badge-tag">Academic Honors</span>
+          </div>
+          <div class="milestone-content">
+            <h3 class="milestone-title">Topper Students &amp; Honors</h3>
+            <p class="milestone-desc">
+              Celebrating top-performing scholars with official graduation diplomas and university bridging honors at
+              our podium ceremony.
+            </p>
+            <a href="#milestones-modal" class="milestone-link">View Details &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Showcase 2: Interactive Classrooms -->
+        <div class="milestone-card">
+          <div class="milestone-img-wrap">
+            <img src="577778481_1292352812904496_5487575399024563323_n.jpg"
+              alt="Interactive Classrooms and Modern Computer Workstations" class="milestone-img">
+            <span class="milestone-badge-tag">Equipped Labs</span>
+          </div>
+          <div class="milestone-content">
+            <h3 class="milestone-title">Interactive Classrooms</h3>
+            <p class="milestone-desc">
+              Dedicated air-conditioned computer workstations where students obtain hands-on typing, software
+              development, and AI practice.
+            </p>
+            <a href="#milestones-modal" class="milestone-link">View Details &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Showcase 3: Annual Functions -->
+        <div class="milestone-card">
+          <div class="milestone-img-wrap">
+            <img src="576754557_1292352059571238_3202130268719943020_n.jpg"
+              alt="Annual Functions and Student Presentations" class="milestone-img">
+            <span class="milestone-badge-tag">Seminars &amp; Events</span>
+          </div>
+          <div class="milestone-content">
+            <h3 class="milestone-title">Annual Functions &amp; Seminars</h3>
+            <p class="milestone-desc">
+              Fostering leadership through student-led podium presentations, debates, theatre showcases, and annual
+              academic ceremonies.
+            </p>
+            <a href="#milestones-modal" class="milestone-link">View Details &rarr;</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       5. WHAT WE OFFER (4-COLUMN GRID ON LIGHT TINT BACKGROUND)
+       ============================================================ */ -->
+  <section class="offer-section">
+    <div class="container">
+      <div class="section-title-wrap">
+        <span class="section-badge">Our Pillars</span>
+        <h2 class="section-title">WHAT WE OFFER</h2>
+        <div class="title-bar"></div>
+        <p class="section-subtitle">
+          Holistic educational methodology built to cultivate intellect, technical capabilities, and personal integrity.
+        </p>
+      </div>
+
+      <div class="offer-grid">
+
+        <!-- Column 1: Comprehensive Curriculum -->
+        <div class="offer-card">
+          <div class="offer-icon-box">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H8V4h12v12z" />
+            </svg>
+          </div>
+          <h3 class="offer-card-title">Comprehensive Curriculum</h3>
+          <p class="offer-card-desc">
+            Standardized, progressive course outlines created to transition novices into skilled practitioners with
+            structured assessments.
+          </p>
+          <a href="#offer-curriculum" class="offer-btn">Details</a>
+        </div>
+
+        <!-- Column 2: Expert Educators -->
+        <div class="offer-card">
+          <div class="offer-icon-box">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 3s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z" />
+            </svg>
+          </div>
+          <h3 class="offer-card-title">Expert Educators</h3>
+          <p class="offer-card-desc">
+            Dedicated teachers and technology mentors providing patient guidance, customized feedback, and one-on-one
+            attention.
+          </p>
+          <a href="#offer-faculty" class="offer-btn">Details</a>
+        </div>
+
+        <!-- Column 3: Interactive Study -->
+        <div class="offer-card">
+          <div class="offer-icon-box">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M21 3H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h5v2h8v-2h5c1.1 0 1.99-.9 1.99-2L23 5c0-1.1-.9-2-2-2zm0 14H3V5h18v12z" />
+            </svg>
+          </div>
+          <h3 class="offer-card-title">Interactive Study</h3>
+          <p class="offer-card-desc">
+            Classroom environments with audio-visual equipment, group coding challenges, live speech practice, and
+            multimedia presentations.
+          </p>
+          <a href="#offer-interactive" class="offer-btn">Details</a>
+        </div>
+
+        <!-- Column 4: Mentorship Programs -->
+        <div class="offer-card">
+          <div class="offer-icon-box">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
+            </svg>
+          </div>
+          <h3 class="offer-card-title">Mentorship Programs</h3>
+          <p class="offer-card-desc">
+            Career path mapping, public university application guidance, interview coaching, and soft-skills workshops
+            for Malir's youth.
+          </p>
+          <a href="#offer-mentorship" class="offer-link-more">More &gt;</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       6. TESTIMONIALS (WHITE SECTION)
+       ============================================================ */ -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-title-wrap">
+        <span class="section-badge">Student Success Stories</span>
+        <h2 class="section-title">TESTIMONIALS</h2>
+        <div class="title-bar"></div>
+        <p class="section-subtitle">
+          Real stories of transformation, self-reliance, and educational breakthrough from our alumni.
+        </p>
+      </div>
+
+      <!-- Featured Testimonial Box -->
+      <div class="featured-testimonial-box">
+        <svg class="featured-quote-icon" viewBox="0 0 24 24">
+          <path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z" />
+        </svg>
+        <p class="featured-testimonial-text">
+          "Apex Education Forum gave me the platform, confidence, and cutting-edge digital skills I needed. Coming from
+          Malir, having access to such passionate mentors and practical labs allowed me to transition into professional
+          technology work. It is truly a beacon of hope for our youth."
+        </p>
+        <h3 class="featured-author-name">Rohan Sharma</h3>
+        <p class="featured-author-role">Alumnus 2024 • Web Development Graduate</p>
+      </div>
+
+      <!-- 3 Student Avatar Testimonial Cards -->
+      <div class="testimonial-avatars-grid">
+
+        <div class="avatar-card">
+          <div class="avatar-circle">
+            <div class="avatar-inner">FZ</div>
+          </div>
+          <h4 class="avatar-name">Fatima Zehra</h4>
+          <p class="avatar-course">English Language 2023</p>
+          <p class="avatar-quote">
+            "The speech training and grammar drills cleared my hesitation. Today I am studying at Karachi University
+            with complete self-assurance."
+          </p>
+        </div>
+
+        <div class="avatar-card">
+          <div class="avatar-circle">
+            <div class="avatar-inner">FA</div>
+          </div>
+          <h4 class="avatar-name">Faraz Ahmed</h4>
+          <p class="avatar-course">Basic Computer &amp; Web 2024</p>
+          <p class="avatar-quote">
+            "The practical computer lab experience was exceptional. Learning MS Office and web design opened freelancing
+            opportunities for me."
+          </p>
+        </div>
+
+        <div class="avatar-card">
+          <div class="avatar-circle">
+            <div class="avatar-inner">AK</div>
+          </div>
+          <h4 class="avatar-name">Ayesha Khan</h4>
+          <p class="avatar-course">App Development &amp; AI 2024</p>
+          <p class="avatar-quote">
+            "Learning prompt engineering and AI app building in Assu Goth was unbelievable. Apex Education Forum is
+            truly bridging the future."
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       COMMUNITY & BLOG HIGHLIGHTS SECTION
+       ============================================================ */ -->
+  <section class="offer-section" id="blog" style="background:#FFFFFF; border-top: 1px solid var(--color-border);">
+    <div class="container">
+      <div class="section-title-wrap">
+        <span class="section-badge">News &amp; Perspectives</span>
+        <h2 class="section-title">Latest From Our Forum</h2>
+        <div class="title-bar"></div>
+        <p class="section-subtitle">
+          Updates, articles, and educational insights from teachers and volunteers in Malir.
+        </p>
+      </div>
+
+      <div class="milestones-grid" style="grid-template-columns: repeat(3, 1fr);">
+
+        <div class="milestone-card" style="background:var(--color-tint-bg); border-color:var(--color-border);">
+          <div class="milestone-img-wrap" style="height:180px;">
+            <img src="576515869_1292352832904494_8075492610934986571_n.jpg" alt="Girls Classroom Session"
+              class="milestone-img">
+            <span class="milestone-badge-tag" style="background:var(--color-royal-blue);">Empowerment</span>
+          </div>
+          <div class="milestone-content">
+            <h4 style="font-size:1.15rem; color:var(--color-navy-dark); font-weight:800; margin-bottom:0.5rem;">
+              Empowering Women Through Computer &amp; Spoken English
+            </h4>
+            <p style="font-size:0.85rem; color:var(--color-text-muted); line-height:1.5; margin-bottom:1rem;">
+              How specialized morning batches at Apex are enabling young women in Malir to enter the formal workforce
+              and universities.
+            </p>
+            <a href="#blog-modal" style="font-size:0.85rem; font-weight:700; color:var(--color-primary-red);">Read
+              Article &rarr;</a>
+          </div>
+        </div>
+
+        <div class="milestone-card" style="background:var(--color-tint-bg); border-color:var(--color-border);">
+          <div class="milestone-img-wrap" style="height:180px;">
+            <img src="578274782_1292352576237853_2271878654570875243_n.jpg" alt="Interactive Student Lecture"
+              class="milestone-img">
+            <span class="milestone-badge-tag" style="background:var(--color-primary-red);">Tech Trends</span>
+          </div>
+          <div class="milestone-content">
+            <h4 style="font-size:1.15rem; color:var(--color-navy-dark); font-weight:800; margin-bottom:0.5rem;">
+              Why AI Prompting is Crucial for Pakistani Students in 2026
+            </h4>
+            <p style="font-size:0.85rem; color:var(--color-text-muted); line-height:1.5; margin-bottom:1rem;">
+              A breakdown of how artificial intelligence tools level the playing field for underprivileged students
+              seeking tech jobs.
+            </p>
+            <a href="#blog-modal" style="font-size:0.85rem; font-weight:700; color:var(--color-primary-red);">Read
+              Article &rarr;</a>
+          </div>
+        </div>
+
+        <div class="milestone-card" style="background:var(--color-tint-bg); border-color:var(--color-border);">
+          <div class="milestone-img-wrap" style="height:180px;">
+            <img src="577806911_1292352806237830_2275085538438807011_n.jpg" alt="Students Writing Examination"
+              class="milestone-img">
+            <span class="milestone-badge-tag" style="background:var(--color-sky-blue);">Academics</span>
+          </div>
+          <div class="milestone-content">
+            <h4 style="font-size:1.15rem; color:var(--color-navy-dark); font-weight:800; margin-bottom:0.5rem;">
+              Bridging Malir Students to Public Universities
+            </h4>
+            <p style="font-size:0.85rem; color:var(--color-text-muted); line-height:1.5; margin-bottom:1rem;">
+              Apex Education Forum's comprehensive preparation roadmap for NED, KU, and Federal university entrance
+              examinations.
+            </p>
+            <a href="#blog-modal" style="font-size:0.85rem; font-weight:700; color:var(--color-primary-red);">Read
+              Article &rarr;</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       7. DARK NAVY FOOTER (4 COLUMNS)
+       ============================================================ */ -->
+  <footer class="main-footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Column 1: Latest Updates -->
+        <div class="footer-col">
+          <h3 class="footer-col-title">LATEST UPDATES</h3>
+          <ul class="footer-updates-list">
+            <li class="footer-update-item">
+              <a href="#enroll" class="footer-update-link">
+                New Batch Enrollment Open for 2026/2027
+              </a>
+              <span class="footer-update-time">
+                <svg style="width:12px;height:12px;fill:currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z" />
+                </svg>
+                November 20, 2026
+              </span>
+            </li>
+            <li class="footer-update-item">
+              <a href="#workshop-modal" class="footer-update-link">
+                Free AI &amp; Web Design Bootcamp Workshop
+              </a>
+              <span class="footer-update-time">
+                <svg style="width:12px;height:12px;fill:currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z" />
+                </svg>
+                November 15, 2026
+              </span>
+            </li>
+            <li class="footer-update-item">
+              <a href="#milestones-modal" class="footer-update-link">
+                Annual Certificate Distribution Ceremony
+              </a>
+              <span class="footer-update-time">
+                <svg style="width:12px;height:12px;fill:currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z" />
+                </svg>
+                November 05, 2026
+              </span>
+            </li>
+            <li class="footer-update-item">
+              <a href="#enroll" class="footer-update-link">
+                Assu Goth Student Scholarship Test
+              </a>
+              <span class="footer-update-time">
+                <svg style="width:12px;height:12px;fill:currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z" />
+                </svg>
+                October 28, 2026
+              </span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Column 2: Newsletter -->
+        <div class="footer-col">
+          <h3 class="footer-col-title">NEWSLETTER</h3>
+          <p class="footer-newsletter-text">
+            Stay updated with our latest course launches, free tech bootcamps, and admissions announcements.
+          </p>
+          <form class="newsletter-form" action="#newsletter-success" method="GET">
+            <input type="email" class="newsletter-input" placeholder="Your email address..." required>
+            <button type="submit" class="newsletter-btn">Subscribe</button>
+          </form>
+          <p style="font-size:0.75rem; color:#64748B; margin-top:0.75rem;">
+            No spam. Unsubscribe at any time.
+          </p>
+        </div>
+
+        <!-- Column 3: Upcoming Events -->
+        <div class="footer-col">
+          <h3 class="footer-col-title">UPCOMING EVENTS</h3>
+
+          <div class="footer-event-mini-card">
+            <div class="event-mini-thumb">
+              <span class="thumb-day">10</span>
+              <span class="thumb-month">Dec</span>
+            </div>
+            <div class="event-mini-info">
+              <h4>AI App Development Demo Day</h4>
+              <p>Assu Goth Main Hall</p>
+            </div>
+          </div>
+
+          <div class="footer-event-mini-card">
+            <div class="event-mini-thumb" style="background:var(--color-primary-red);">
+              <span class="thumb-day">22</span>
+              <span class="thumb-month">Dec</span>
+            </div>
+            <div class="event-mini-info">
+              <h4>English Speaking Gala &amp; Debates</h4>
+              <p>Apex Auditorium</p>
+            </div>
+          </div>
+
+          <div class="footer-event-mini-card">
+            <div class="event-mini-thumb" style="background:var(--color-sky-blue);">
+              <span class="thumb-day">08</span>
+              <span class="thumb-month">Jan</span>
+            </div>
+            <div class="event-mini-info">
+              <h4>University Admission Guidance Fair</h4>
+              <p>Public University Outreach</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Column 4: Contact Us -->
+        <div class="footer-col">
+          <h3 class="footer-col-title">CONTACT US</h3>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+              </svg>
+              <span>Assu Goth, Malir City, Karachi, Sindh, Pakistan</span>
+            </li>
+            <li class="footer-contact-item">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+              </svg>
+              <span>0322-2192266 / 0309-6494721</span>
+            </li>
+            <li class="footer-contact-item">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+              </svg>
+              <span>info@apexeducation.com</span>
+            </li>
+          </ul>
+
+          <!-- Bold White ESTD. 2017 Badge -->
+          <div class="estd-badge-container">
+            <span>ESTD.</span>
+            <strong>2017</strong>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom Copyright Bar -->
+      <div class="footer-bottom">
+        <p>&copy; 2017 &ndash; 2026 APEX EDUCATION FORUM. All rights reserved. Empowering Malir Through Quality
+          Education.</p>
+        <div class="footer-bottom-links">
+          <a href="#about">About</a>
+          <a href="#courses">Courses</a>
+          <a href="#milestones">Milestones</a>
+          <a href="#enroll">Admissions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       PURE CSS :target MODALS (SYLLABUS & ENROLLMENT POPUPS)
+       ============================================================ -->
+
+  <!-- Modal 1: Web Development -->
+  <div class="modal-overlay" id="web-dev">
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn" title="Close Modal">&times;</a>
+      <span class="modal-badge">Full Syllabus &amp; Details</span>
+      <h3 class="modal-title">Web Development Course</h3>
+      <div class="modal-body">
+        <p><strong>Duration:</strong> 3 Months (Classes 3 days a week, 2-hour practical lab sessions)</p>
+        <p><strong>Eligibility:</strong> Open to all students with basic computer familiarity.</p>
+        <p><strong>Course Curriculum:</strong></p>
+        <ul>
+          <li><strong>Module 1: Semantic HTML5</strong> &ndash; Document structure, forms, tables, accessibility, and
+            modern media tags.</li>
+          <li><strong>Module 2: Advanced CSS3</strong> &ndash; Selectors, box model, CSS Grid, Flexbox, media queries,
+            and responsive layouts.</li>
+          <li><strong>Module 3: UI Design Systems</strong> &ndash; Color theory, typography hierarchy, mobile-first
+            design, and SVG icons.</li>
+          <li><strong>Module 4: Practical Capstone</strong> &ndash; Build, polish, and host a personal multi-page
+            portfolio website.</li>
+        </ul>
+        <p><strong>Certification:</strong> Official Apex Education Forum Certificate upon project defense.</p>
+      </div>
+      <div class="modal-actions">
+        <a href="#" class="btn-cta-outline"
+          style="color:var(--color-navy-dark); border-color:var(--color-border);">Close</a>
+        <a href="#enroll" class="btn-cta-red">Apply For Web Development &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 2: App Development Using AI -->
+  <div class="modal-overlay" id="app-ai">
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn" title="Close Modal">&times;</a>
+      <span class="modal-badge">Full Syllabus &amp; Details</span>
+      <h3 class="modal-title">App Development Using AI</h3>
+      <div class="modal-body">
+        <p><strong>Duration:</strong> 3 Months (Hands-on project oriented)</p>
+        <p><strong>Tools:</strong> AI Coding Assistants, Prompt Engineering, React Native / Flutter Prototypes, Cloud
+          APIs.</p>
+        <p><strong>Course Curriculum:</strong></p>
+        <ul>
+          <li><strong>Module 1: AI Prompt Engineering</strong> &ndash; Crafting effective prompts to generate robust
+            code and UI components.</li>
+          <li><strong>Module 2: App Architecture &amp; UI</strong> &ndash; Designing cross-platform screens, navigation,
+            and state flows.</li>
+          <li><strong>Module 3: Fast Prototyping with AI</strong> &ndash; Assembling functional apps 5x faster using
+            assistive AI models.</li>
+          <li><strong>Module 4: Deployment &amp; Testing</strong> &ndash; Debugging, mobile emulator testing, and
+            deploying mobile APKs.</li>
+        </ul>
+        <p><strong>Outcome:</strong> Deploy at least 2 complete functional applications during the course.</p>
+      </div>
+      <div class="modal-actions">
+        <a href="#" class="btn-cta-outline"
+          style="color:var(--color-navy-dark); border-color:var(--color-border);">Close</a>
+        <a href="#enroll" class="btn-cta-red">Apply For AI App Dev &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 3: Basic Computer -->
+  <div class="modal-overlay" id="basic-computer">
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn" title="Close Modal">&times;</a>
+      <span class="modal-badge">Full Syllabus &amp; Details</span>
+      <h3 class="modal-title">Basic Computer Literacy</h3>
+      <div class="modal-body">
+        <p><strong>Duration:</strong> 2 Months (Ideal for school, college students &amp; beginners)</p>
+        <p><strong>Modules Covered:</strong></p>
+        <ul>
+          <li><strong>Computer Fundamentals:</strong> Windows OS, file management, hardware basics, and system security.
+          </li>
+          <li><strong>Microsoft Word:</strong> Official document formatting, resumes, application letters, and printing.
+          </li>
+          <li><strong>Microsoft Excel:</strong> Spreadsheets, formulas, calculations, budgets, and automated charts.
+          </li>
+          <li><strong>Microsoft PowerPoint:</strong> Visual presentation creation, animations, and slide design.</li>
+          <li><strong>Touch Typing &amp; Internet:</strong> English typing speed drills, safe web browsing, search
+            engines, and Gmail.</li>
+        </ul>
+      </div>
+      <div class="modal-actions">
+        <a href="#" class="btn-cta-outline"
+          style="color:var(--color-navy-dark); border-color:var(--color-border);">Close</a>
+        <a href="#enroll" class="btn-cta-red">Enroll in Basic Computer &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 4: English Language -->
+  <div class="modal-overlay" id="english-lang">
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn" title="Close Modal">&times;</a>
+      <span class="modal-badge">Full Syllabus &amp; Details</span>
+      <h3 class="modal-title">English Language Mastery</h3>
+      <div class="modal-body">
+        <p><strong>Duration:</strong> 3 Months (Focus on spoken fluency and interview skills)</p>
+        <p><strong>Modules Covered:</strong></p>
+        <ul>
+          <li><strong>Grammar &amp; Vocabulary:</strong> Tenses, sentence structures, idioms, and functional vocabulary.
+          </li>
+          <li><strong>Pronunciation &amp; Accent:</strong> Phonetics, word stress, rhythm, and clarity.</li>
+          <li><strong>Public Speaking &amp; Debates:</strong> Podium speeches, overcoming stage fright, and group
+            discussions.</li>
+          <li><strong>Professional Communication:</strong> Job interview drills, email writing, and interpersonal
+            dialogue.</li>
+        </ul>
+      </div>
+      <div class="modal-actions">
+        <a href="#" class="btn-cta-outline"
+          style="color:var(--color-navy-dark); border-color:var(--color-border);">Close</a>
+        <a href="#enroll" class="btn-cta-red">Enroll in English Language &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 5: Admission Enrollment Form (Matches Official Paper Form) -->
+  <div class="modal-overlay" id="enroll">
+    <div class="modal-card" style="max-width: 680px;">
+      <a href="#" class="modal-close-btn" title="Close Modal">&times;</a>
+      <span class="modal-badge">Admission Application Form</span>
+      <h3 class="modal-title">Apex Education Forum Admission</h3>
+      <p style="font-size:0.85rem; color:var(--color-text-muted); margin-bottom:1rem;">
+        Excellence in Education &amp; Technology &bull; Assu Goth, Malir City, Karachi
+      </p>
+
+      <form action="#newsletter-success" method="GET" class="enroll-form-grid">
+        <div class="form-group">
+          <label class="form-label">Student's Full Name *</label>
+          <input type="text" class="form-input" placeholder="e.g. Riaz Ahmed" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Date of Birth *</label>
+          <input type="date" class="form-input" required>
+        </div>
+
+        <div class="form-group full-width">
+          <label class="form-label">Residential Address *</label>
+          <input type="text" class="form-input" placeholder="e.g. Assu Goth, Malir City, Karachi" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Parent / Guardian Name *</label>
+          <input type="text" class="form-input" placeholder="e.g. Faraz Ahmed" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Contact Number (WhatsApp) *</label>
+          <input type="tel" class="form-input" placeholder="0322-XXXXXXX" required>
+        </div>
+
+        <div class="form-group full-width">
+          <label class="form-label">Course Selection *</label>
+          <select class="form-select" required>
+            <option value="">-- Choose Your Course --</option>
+            <option value="web">Web Designing &amp; Development Using AI</option>
+            <option value="app">Mobile Application Development Using AI</option>
+            <option value="basic">Basic Computer (MS Office, Windows, Typing)</option>
+            <option value="english">English Language (Spoken &amp; Grammar)</option>
+          </select>
+        </div>
+
+        <div class="form-group full-width"
+          style="font-size:0.8rem; color:var(--color-text-muted); background:var(--color-tint-bg); padding:0.75rem; border-radius:var(--radius-sm);">
+          <strong>Code of Conduct Summary:</strong><br>
+          1. Punctuality is strictly observed.<br>
+          2. Maintenance fee: Rs. 300 (IT/Mobile App) | Rs. 200 (Language).<br>
+          3. Mobile phone usage during lecture hours is prohibited.
+        </div>
+
+        <div class="form-group full-width"
+          style="margin-top:0.5rem; display:flex; justify-content:flex-end; gap:0.75rem;">
+          <a href="#" class="btn-cta-outline"
+            style="color:var(--color-navy-dark); border-color:var(--color-border); padding:0.7rem 1.5rem;">Cancel</a>
+          <button type="submit" class="btn-cta-red" style="padding:0.7rem 1.75rem;">Submit Application &rarr;</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal 6: Milestones Gallery & Highlights -->
+  <div class="modal-overlay" id="milestones-modal">
+    <div class="modal-card" style="max-width:750px;">
+      <a href="#" class="modal-close-btn" title="Close Modal">&times;</a>
+      <span class="modal-badge">Photo Highlights</span>
+      <h3 class="modal-title">Apex Academic Milestones</h3>
+      <div class="modal-body">
+        <p>Since 2017, Apex Education Forum has transformed education across Assu Goth, Salaar Goth, and Dawood Goth.
+          Here are verified snapshots from our ongoing educational journey:</p>
+
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin:1.25rem 0;">
+          <div style="border-radius:var(--radius-md); overflow:hidden; border:1px solid var(--color-border);">
+            <img src="558288027_1292352779571166_5513082805964387810_n.jpg" alt="Awards Distribution"
+              style="height:160px; width:100%; object-fit:cover;">
+            <p style="padding:0.5rem; font-size:0.8rem; font-weight:700;">Certificate &amp; Medal Ceremonies</p>
+          </div>
+          <div style="border-radius:var(--radius-md); overflow:hidden; border:1px solid var(--color-border);">
+            <img src="576515869_1292352832904494_8075492610934986571_n.jpg" alt="Female Education Batch"
+              style="height:160px; width:100%; object-fit:cover;">
+            <p style="padding:0.5rem; font-size:0.8rem; font-weight:700;">Female Empowerment Batches</p>
+          </div>
+          <div style="border-radius:var(--radius-md); overflow:hidden; border:1px solid var(--color-border);">
+            <img src="577778481_1292352812904496_5487575399024563323_n.jpg" alt="Computer Workstations"
+              style="height:160px; width:100%; object-fit:cover;">
+            <p style="padding:0.5rem; font-size:0.8rem; font-weight:700;">Dedicated PC Workstations</p>
+          </div>
+          <div style="border-radius:var(--radius-md); overflow:hidden; border:1px solid var(--color-border);">
+            <img src="576754557_1292352059571238_3202130268719943020_n.jpg" alt="Student Presentation"
+              style="height:160px; width:100%; object-fit:cover;">
+            <p style="padding:0.5rem; font-size:0.8rem; font-weight:700;">Public Speaking at the Apex Podium</p>
+          </div>
+        </div>
+      </div>
+      <div class="modal-actions">
+        <a href="#" class="btn-cta-red">Close Gallery</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 7: Original Founder Speech Banner View -->
+  <div class="modal-overlay" id="founder-modal">
+    <div class="modal-card" style="max-width:850px;">
+      <a href="#" class="modal-close-btn" title="Close Modal">&times;</a>
+      <span class="modal-badge">Historical Archive</span>
+      <h3 class="modal-title">Founder's Original Speech Banner</h3>
+      <div class="modal-body" style="text-align:center;">
+        <img src="The-founder.jpg" alt="Hammal Mir Founder Speech Original Banner"
+          style="width:100%; border-radius:var(--radius-md); box-shadow:var(--shadow-md); margin-bottom:1rem;">
+        <p style="font-size:0.85rem; color:var(--color-text-muted);">
+          Official banner of Founder Hammal Mir detailing the core mission of Apex Education Forum in Assu Goth, Malir.
+        </p>
+      </div>
+      <div class="modal-actions">
+        <a href="#" class="btn-cta-red">Close</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 8: Search Results -->
+  <div class="modal-overlay" id="search-modal">
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn" title="Close Modal">&times;</a>
+      <span class="modal-badge">Search Results</span>
+      <h3 class="modal-title">Search Apex Forum</h3>
+      <div class="modal-body">
+        <p>Showing quick matched results for your query:</p>
+        <ul style="margin-top:1rem;">
+          <li><a href="#web-dev" style="color:var(--color-primary-red); font-weight:700;">Web Development Course</a>
+            &ndash; HTML5, CSS3, Responsive Design, Capstone.</li>
+          <li><a href="#app-ai" style="color:var(--color-primary-red); font-weight:700;">App Development Using AI</a>
+            &ndash; Prompt Engineering, Smart UI, Mobile Apps.</li>
+          <li><a href="#basic-computer" style="color:var(--color-primary-red); font-weight:700;">Basic Computer
+              Course</a> &ndash; MS Office, Windows, Touch Typing.</li>
+          <li><a href="#english-lang" style="color:var(--color-primary-red); font-weight:700;">English Language
+              Mastery</a> &ndash; Spoken English, Grammar, Interview Confidence.</li>
+          <li><a href="#about" style="color:var(--color-royal-blue); font-weight:700;">About Founder Hammal Mir</a>
+            &ndash; Read the mission and vision for Malir.</li>
+        </ul>
+      </div>
+      <div class="modal-actions">
+        <a href="#" class="btn-cta-red">Done</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 9: Newsletter & Form Submission Confirmation -->
+  <div class="modal-overlay" id="newsletter-success">
+    <div class="modal-card" style="text-align:center;">
+      <a href="#" class="modal-close-btn" title="Close Modal">&times;</a>
+      <div
+        style="width:60px; height:60px; border-radius:50%; background:rgba(230,30,42,0.1); color:var(--color-primary-red); display:flex; align-items:center; justify-content:center; margin:0 auto 1.25rem; font-size:2rem;">
+        &check;
+      </div>
+      <h3 class="modal-title">Thank You!</h3>
+      <p class="modal-body">
+        Your submission has been recorded successfully at Apex Education Forum. Our admissions team in Assu Goth, Malir
+        will reach out to you shortly via WhatsApp / Phone.
+      </p>
+      <div class="modal-actions" style="justify-content:center;">
+        <a href="#" class="btn-cta-red">Return to Home</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modals for "What We Offer" Details -->
+  <div class="modal-overlay" id="offer-curriculum">
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn">&times;</a>
+      <span class="modal-badge">Pillar 1</span>
+      <h3 class="modal-title">Comprehensive Curriculum</h3>
+      <div class="modal-body">
+        <p>Our syllabus is continually updated by industry practitioners to keep Malir's youth competitive. We combine
+          conceptual depth with hands-on practice, weekly coding tasks, and real-time assessments.</p>
+      </div>
+      <div class="modal-actions"><a href="#" class="btn-cta-red">Close</a></div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="offer-faculty">
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn">&times;</a>
+      <span class="modal-badge">Pillar 2</span>
+      <h3 class="modal-title">Expert Educators</h3>
+      <div class="modal-body">
+        <p>Our educators bring empathy and technical rigor to every lecture. With dedicated office hours and mentor
+          support, no student is left behind regardless of their initial skill level.</p>
+      </div>
+      <div class="modal-actions"><a href="#" class="btn-cta-red">Close</a></div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="offer-interactive">
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn">&times;</a>
+      <span class="modal-badge">Pillar 3</span>
+      <h3 class="modal-title">Interactive Study &amp; Modern Labs</h3>
+      <div class="modal-body">
+        <p>Learning at Apex is experiential. Students collaborate on group presentations, build live projects in the
+          computer lab, and participate in peer code reviews and public speaking seminars.</p>
+      </div>
+      <div class="modal-actions"><a href="#" class="btn-cta-red">Close</a></div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="offer-mentorship">
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn">&times;</a>
+      <span class="modal-badge">Pillar 4</span>
+      <h3 class="modal-title">Mentorship &amp; University Bridging</h3>
+      <div class="modal-body">
+        <p>Beyond classroom courses, we provide admissions roadmaps for public universities like Karachi University,
+          NED, and Dawood University, helping students overcome economic and systemic barriers.</p>
+      </div>
+      <div class="modal-actions"><a href="#" class="btn-cta-red">Close</a></div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="workshop-modal">
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn">&times;</a>
+      <span class="modal-badge">Special Workshop</span>
+      <h3 class="modal-title">AI &amp; Web Design Free Bootcamp</h3>
+      <div class="modal-body">
+        <p>Join our weekend hands-on seminar covering how to build responsive websites with HTML5/CSS3 and accelerate
+          your coding with modern AI tooling. Open to all students in Malir!</p>
+      </div>
+      <div class="modal-actions"><a href="#enroll" class="btn-cta-red">Register Seat &rarr;</a></div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="blog-modal">
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn">&times;</a>
+      <span class="modal-badge">Forum Blog</span>
+      <h3 class="modal-title">Community Education in Malir</h3>
+      <div class="modal-body">
+        <p>Since 2017, Apex Education Forum has continuously worked to bring out-of-school children into structured
+          learning, offering technology and English literacy as life-changing tools for social mobility.</p>
+      </div>
+      <div class="modal-actions"><a href="#" class="btn-cta-red">Close</a></div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       LIGHTWEIGHT JAVASCRIPT SNIPPET (COURSES DROPDOWN HOVER)
+       ============================================================ -->
+  <script>
+    // Lightweight JS snippet for mouseenter and mouseleave on "Courses" dropdown
+    document.addEventListener('DOMContentLoaded', function () {
+      var navCourses = document.getElementById('nav-courses');
+      var coursesDropdown = document.getElementById('courses-dropdown');
+
+      if (navCourses && coursesDropdown) {
+        navCourses.addEventListener('mouseenter', function () {
+          coursesDropdown.classList.add('show-dropdown');
+        });
+
+        navCourses.addEventListener('mouseleave', function () {
+          coursesDropdown.classList.remove('show-dropdown');
+        });
+      }
+    });
+  </script>
+
+</body>
+
+</html>
